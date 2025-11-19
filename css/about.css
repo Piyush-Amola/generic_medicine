@@ -1,0 +1,181 @@
+/* ===================== Container ===================== */
+.main_container {
+  max-width: 1200px;
+  padding: 40px 20px;
+  margin: 0 auto;
+  display: flex;
+  flex-direction: column;
+  gap: 40px;
+}
+
+/* ===================== Card ===================== */
+.card {
+  background-color: #ffffff;
+  color: #222222;
+  border-radius: 12px;
+  padding: 30px 40px;
+  margin-bottom: 30px;
+  box-shadow: 0 10px 25px rgba(0, 0, 0, 0.08);
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 15px 30px rgba(0, 0, 0, 0.15);
+}
+
+/* ===================== Headings ===================== */
+
+img {
+  height: auto;
+  max-width: 100%;
+  display: block;
+  margin: 0 auto 20px auto;
+  border-radius: 8px;
+}
+
+h1 {
+  font-size: 2.5rem;
+  font-weight: 700;
+  color: #131313;
+  text-align: center;
+  margin-bottom: 10px;
+}
+
+.subtitle {
+  font-size: 1rem;
+  color: #4c5454;
+  text-align: center;
+  margin-bottom: 30px;
+}
+
+.section-title {
+  font-size: 1.5rem;
+  color: #009c8e;
+  font-weight: 600;
+  margin: 30px 0 15px 0;
+  border-left: 4px solid #009c8e;
+  padding-left: 10px;
+}
+
+/* ===================== Paragraphs & Lists ===================== */
+p {
+  font-size: 1rem;
+  color: #333333;
+  margin-bottom: 10px;
+}
+
+ul {
+  list-style: disc;
+  padding-left: 20px;
+}
+
+li {
+  margin-bottom: 8px;
+}
+
+/* ===================== Skills ===================== */
+.skills {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+  margin-top: 10px;
+}
+
+.skill {
+  background-color: #00b89f;
+  color: #ffffff;
+  padding: 8px 15px;
+  border-radius: 20px;
+  font-size: 0.875rem;
+  font-weight: 500;
+  border: 1px solid #009c8e;
+  transition: all 0.3s ease;
+}
+
+.skill:hover {
+  background-color: #009c8e;
+  cursor: pointer;
+}
+
+/* ===================== Experience & Hobbies ===================== */
+.experience-item,
+.hobby-item {
+  margin-bottom: 10px;
+  font-size: 0.95rem;
+  color: #333333;
+}
+
+/* ===================== Contact ===================== */
+.contact a {
+  color: #00b89f;
+  font-weight: 600;
+  text-decoration: none;
+  transition: color 0.3s;
+}
+
+.contact a:hover {
+  color: #007f70;
+  text-decoration: underline;
+}
+
+/* ===================== Responsive ===================== */
+
+/* Medium screens (tablets) */
+@media (max-width: 992px) {
+  .card {
+    padding: 25px 30px;
+  }
+
+  h1 {
+    font-size: 2.2rem;
+  }
+
+  .section-title {
+    font-size: 1.35rem;
+  }
+
+  .skills {
+    gap: 8px;
+  }
+}
+
+/* Small screens (phones) */
+@media (max-width: 768px) {
+  .main_container {
+    padding: 20px 15px;
+  }
+
+  .card {
+    padding: 20px 25px;
+  }
+
+  h1 {
+    font-size: 1.8rem;
+  }
+
+  .section-title {
+    font-size: 1.2rem;
+  }
+
+  p,
+  li {
+    font-size: 0.95rem;
+  }
+}
+
+/* Extra-small phones */
+@media (max-width: 480px) {
+  h1 {
+    font-size: 1.6rem;
+  }
+
+  img {
+    width: 100%;
+  }
+
+  .skill {
+    padding: 6px 12px;
+    font-size: 0.8rem;
+  }
+}

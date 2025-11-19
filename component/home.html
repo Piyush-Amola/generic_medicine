@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Generic Medicine Finder</title>
+    <link rel="stylesheet" href="../css/style.css" />
+    <link rel="stylesheet" href="../css/home.css" />
+  </head>
+ 
+  <body>
+    <div class="container">
+      <!-- ---------- Header ---------- -->
+      <div id="header"></div>
+
+      <!-- ---------- Main Content ---------- -->
+      <main>
+        <section id="home">
+          <label for="medicinesearch">Medicine Name</label>
+
+          <input
+            type="text"
+            id="medicinesearch"
+            placeholder="Enter medicine name"
+          />
+
+          <div id="button">
+            <button onclick="alternativesSearch()" type="button">
+              Find Alternatives
+            </button>
+          </div>
+        </section>
+
+        <section class="detial_section">
+          <h1>Welcome to GenMed – Your Generic Medicine Finder</h1>
+
+          <div class="content">
+            <p>
+              This website provides general medical information intended for
+              educational purposes, including basic explanations of common
+              health conditions, preventive care practices, and standard
+              guidelines for maintaining overall wellbeing.
+            </p>
+
+            <img
+              src="../image/image.png"
+              alt="Pradhan Mantri Jan Aushadhi Kendra"
+            />
+          </div>
+        </section>
+
+        <section id="result" style="display: none"></section>
+      </main>
+
+      <!-- ----------  Footer ---------- -->
+      <div id="footer"></div>
+    </div>
+
+    <script src="../javascript/home.js"></script>
+    <script src="../javascript/script.js"></script>
+  </body>
+</html>
